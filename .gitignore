@@ -1,0 +1,66 @@
+
+# =========================
+# Environment variables / Secrets
+# =========================
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# =========================
+# Python
+# =========================
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# =========================
+# Frontend
+# =========================
+node_modules/
+dist/
+.vite/
+coverage/
+
+# =========================
+# Backend runtime data
+# =========================
+backend/temp/
+backend/lectures/
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# OS generated files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Editor / IDE
+# =========================
+.idea/
+.github/modernize/
+previous/
+.zip
+cmd.txt
+classecho-fixed.zip
+
+
+# All ZIP archives, including nested folders
+*.zip
+**/*.zip

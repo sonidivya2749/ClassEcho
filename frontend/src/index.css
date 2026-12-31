@@ -1,0 +1,105 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter+Tight:ital,wght@0,300..800;1,300..800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-cream: #EBECE0;
+  --ink: #131313;
+  --ink-muted: #5C5A50;
+  --panel-black: #131313;
+
+  --accent-vermilion: #F5350A;
+  --accent-orange: #F8A114;
+  --accent-purple: #7D33D4;
+  --accent-rust: #99562B;
+  --accent-pink: #E091B0;
+  --accent-slate: #92A6AD;
+
+  --font-display: 'Archivo Black', system-ui, sans-serif;
+  --font-body: 'Inter Tight', 'Inter', system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--bg-cream);
+    color: var(--ink);
+    font-family: var(--font-body);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Global Keyboard Focus ring on cream */
+  *:focus-visible {
+    outline: 2px solid var(--ink) !important;
+    outline-offset: 2px !important;
+  }
+
+  /* Admin Secret Key Input Focus Exception */
+  .admin-key-input:focus-visible {
+    outline: 2px solid var(--accent-vermilion) !important;
+    outline-offset: 2px !important;
+  }
+}
+
+.font-display-condensed {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+}
+
+.font-body-sans {
+  font-family: var(--font-body);
+}
+
+/* Custom Minimal Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #131313;
+  border-radius: 0px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-vermilion);
+}
+
+/* 3D Flip Card Effect */
+.perspective-1000 {
+  perspective: 1000px;
+  -webkit-perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+  -webkit-transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+  -webkit-transform: rotateY(180deg);
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
